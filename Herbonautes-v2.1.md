@@ -6,7 +6,7 @@ Debugging :
 * Issues on export
 * Issues on zooming in the viewer
 
-Functionality formerly using Google tools will be using equivalent OS tools (Leaflet, OpenTopo and OpenStreetMap)<br>
+Functionality formerly using Google tools will be using equivalent open source tools (Leaflet, OpenTopo and OpenStreetMap)<br>
 
 The v2.1 will be opening the use of the code:
 * Password being deleted from the source code
