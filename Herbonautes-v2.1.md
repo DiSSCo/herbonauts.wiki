@@ -8,9 +8,7 @@ Debugging :
 
 Functionality formerly using Google tools will be using equivalent open source tools (Leaflet, OpenTopo and OpenStreetMap)<br>
 
-The v2.1 will be opening the use of the code:
-* Password being deleted from the source code
-* Allowing the system to start without the ReColNat infrastructure background (V2 was linked to it for batch setting and for the exports)
+The v2.1 will be opening the use of the code by allowing the system to start without the ReColNat infrastructure background (V2 was linked to it for batch setting and for the exports)
 
 ***
 
