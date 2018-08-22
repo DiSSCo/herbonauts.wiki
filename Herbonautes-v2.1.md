@@ -1,4 +1,4 @@
-# Herbonauts V2.1 Road map
+# Herbonauts V2.1 road map
 The code initially shared here is Les Herbonautes v2.1 <br>
 ### First release (end of August 2018)
 
