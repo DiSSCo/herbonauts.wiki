@@ -27,3 +27,4 @@ further new functionalities planed:
 * Task completion of the mission will be based on the completed specimen count rather than on contribution count, facilitating the mission design
 * Within the mapping application, a tool to help evaluate distance between two point on a map will be provided
 * To allow design of a mission based on Zoological specimen, possibility to have several images for the same specimen, displayed at the same time, will be set (zoological specimens labels being often imaged separately from the specimen itself, and the specimens being imaged under different angles)
+* Add notifications: send a notification to users when a new message is posted in the mission discussion. Send a notification to users when a new message is posted on a specimen they already transcribed (settings in profile to get ride of both).
