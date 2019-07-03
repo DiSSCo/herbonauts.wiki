@@ -9,7 +9,7 @@ _New stuff:_
 * New badges: Tope là : to promote correction of data , Porte-bonheur(Lucky): when you contribute on a trifolium species, Parrain: when someone you invited register on the website 
 * Add a 'parrainage' function: you can now send invite to other people via the website. They will get a templated mail. 
 
-Fixed:
+_Fixed:_
 * https://github.com/DiSSCo/herbonauts/milestone/1
 
 
