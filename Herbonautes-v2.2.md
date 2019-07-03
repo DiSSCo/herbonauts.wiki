@@ -1,8 +1,8 @@
 ## Release notes
 
-07/2019
-_New stuff:_
+07/2019 
 
+_New stuff:_
 * A mission can now have multiple chiefs
 * Add a visualization tool (for admin) to see free disk space
 * Add a button to clear old images on the disk
